@@ -4,7 +4,7 @@
 
 I build data tools in **Python, SQL and R**. I’ve been the person building a turnout model and the organizer knocking on doors. I’ve also been a news editor and a software tester at Unify One, where I helped investigate a medical device bug by tracing signals on a circuit board.
 
-Founder of [Oommen & Company](https://devinoommen.com) · [LinkedIn](https://www.linkedin.com/in/devinoommen/) · [devin@oommen.org](mailto:devin@oommen.org)
+Founder of [Oommen & Company](https://devinoommen.com) · [oommen.org](http://oommen.org/) · [devin@oommen.org](mailto:devin@oommen.org)
 
 ## Selected projects
 
